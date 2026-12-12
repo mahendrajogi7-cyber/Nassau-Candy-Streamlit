@@ -1,0 +1,20 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Dataset files - keep private until permission is confirmed
+Nassau Candy Distributor.csv
+Nassau Candy Distributor - Adjusted.csv
+
+# Temporary files
+*.log
+.DS_Store
